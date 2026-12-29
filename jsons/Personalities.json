@@ -1,0 +1,32 @@
+[
+{
+    "name": "Catherine",
+    "production": 7,
+    "food": 3,
+    "gold": 5,
+    "science": 8,
+    "culture": 6,
+    "happiness": 5,
+    "faith": 6,
+    "military": 5,
+    "aggressive": 5,
+    "declareWar": 4,
+    "commerce": 7,
+    "diplomacy": 7,
+    "loyal": 6,
+    "expansion": 10,
+    "denounceWillingness": 6,
+    "priorities": {
+      "Tradition": 6,
+      "Liberty": 8,
+      "Honor": 3,
+      "Commerce": 6,
+      "Patronage": 6,
+      "Piety": 8,
+      "Rationalism": 10,
+      "Freedom": 2,
+      "Autocracy": 3,
+      "Order": 7
+    }
+}
+  ]  
