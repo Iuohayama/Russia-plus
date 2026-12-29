@@ -24,7 +24,7 @@
 		"favoredReligion": "Christianity",
 		"uniqueName": "Siberian Riches",
 		"uniques": ["[+2 Production] from every [Strategic resource]","[+100]% [Horses] resource production",
-			"[+100]% [Iron] resource production","[+100]% [Uranium] resource production"],
+			"[+100]% [Iron] resource production","[+100]% [Uranium] resource production","[+20]% [Science] [in all cities] <starting from the [Atomic era]>"],
 		"cities": ["Moscow","St. Petersburg","Novgorod","Rostov","Yaroslavl","Yekaterinburg","Yakutsk","Vladivostok","Smolensk","Orenburg",
 			"Krasnoyarsk","Khabarovsk","Bryansk","Tver","Novosibirsk","Magadan","Murmansk","Irkutsk","Chita","Samara",
 			"Arkhangelsk","Chelyabinsk","Tobolsk","Vologda","Omsk","Astrakhan","Kursk","Saratov","Tula","Vladimir","Perm",
