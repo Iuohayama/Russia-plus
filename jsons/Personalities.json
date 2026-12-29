@@ -1,14 +1,14 @@
 [
 {
     "name": "Catherine",
-    "production": 7,
+    "production": 8,
     "food": 3,
     "gold": 5,
     "science": 10,
     "culture": 6,
     "happiness": 5,
     "faith": 6,
-    "military": 5,
+    "military": 8,
     "aggressive": 5,
     "declareWar": 4,
     "commerce": 7,
